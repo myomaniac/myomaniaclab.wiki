@@ -1,5 +1,3 @@
-# ☁️ Backing Up Proxmox VE Config to Google Drive (Without VM Images)
-
 This guide shows how to back up your **Proxmox Virtual Environment configuration** (without VM disk images) to **Google Drive**, using the powerful and flexible `rclone` tool. This is perfect for homelab users or admins who want to:
 
 - Preserve system configurations
